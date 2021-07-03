@@ -1,0 +1,2 @@
+Our project “The Right Job” is transparent and works with all highest number of companies.We’ve Compiled thousands of real company reviews from real employees which will make you more educated to choose the right decision. The aim of the project is to create from scratch, an ad-supported web-based job searching platform. Besides applying for the job, users will find the authentic direct reviews from the past employee of the companies. We are here to ease the process of job seekers and companies.
+
