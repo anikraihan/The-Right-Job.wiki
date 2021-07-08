@@ -38,15 +38,15 @@ DocBlocks are always enclosed in a particular comment-type, called a DocComment.
 
 DocBlocks are divided into three parts. Each of these parts is optional, except that the Description can not exist without a Summary.
 
-**Summary**
+### **Summary**
 The Summary, sometimes called a short description, provides a brief introduction into the function of the associated element. A Summary ends when it encounters either of the below situations:
 
 - a period ., followed by a line break - or a blank (comment) line.
 
-**Description**
+### **Description**
 The Description, sometimes called the long description, can provide more information. Examples of additional information are: a description of a function's algorithm, a usage example or a description of how a class fits in the whole of the application's architecture. The description ends when the first tag is encountered on a new line or when the DocBlock is closed.
 
-**Tags and Annotations**
+### **Tags and Annotations**
 These provide a way to succinctly and uniformly provide meta-information about the associated element. Tags can, for example, describe the type of information that is returned by a method or function. Each tag is preceded by an at-sign (@) and starts on a new line.
 
 
