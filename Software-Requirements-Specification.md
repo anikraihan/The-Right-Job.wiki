@@ -24,9 +24,11 @@ A job portal is a website that bridges the gap between employers and job seekers
 
 ## 1.3 Intended Use
 
-## Developers: Developers may use this SRS to quickly grasp what the project is about, which parts they should concentrate on, which parts they should enhance, and whether there is any room to add additional features or functions in the future. Project testers: This SRS may be used by project testers to test software according to specifications. This will make testing more organized since testers will be able to quickly figure out where to search and what error or problem they should be looking for thanks to SRS.
+## Developers: 
+Developers may use this SRS to quickly grasp what the project is about, which parts they should concentrate on, which parts they should enhance, and whether there is any room to add additional features or functions in the future. Project testers: This SRS may be used by project testers to test software according to specifications. This will make testing more organized since testers will be able to quickly figure out where to search and what error or problem they should be looking for thanks to SRS.
 
-## Marketing Department: The marketing department may utilize this SRS to get a sense of what they want to advertise, as well as what the project's features are and how they will benefit customers or users.
+## Marketing Department:
+The marketing department may utilize this SRS to get a sense of what they want to advertise, as well as what the project's features are and how they will benefit customers or users.
 
 ## 1.4 Product Scope
 
