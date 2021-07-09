@@ -15,22 +15,17 @@ If phive is globally installed, you can run the following command:
 Once you run the command, phpDocumentor will be installed and it can be executed directly.
 
 
-**By downloading the PHAR**
 
-You can download the latest PHAR file from https://phpdoc.org/phpDocumentor.phar or download a specific version from https://github.com/phpDocumentor/phpDocumentor/releases.
 
-The phar file can be used by invoking PHP directly and providing the phar file as a parameter:
+ ## To generate documentation__
 
-`$ php phpDocumentor.phar -d . -t docs/api`
+The basic usage of phpDocumentor is to provide an input location using the command line options (-d for a directory, -f for a file) and tell it to output your documentation to a folder of your liking (-t).
 
-or, on Mac and Linux, you can mark it as executable and move it to your bin folder:
+For example:
 
-`$ chmod +x phpDocumentor.phar`
-`$ mv phpDocumentor.phar /usr/local/bin/phpDocumentor`
+`$ phpdoc -d ./src -t ./docs/api`
 
-After that you can run it globally:
 
-`$ phpDocumentor -d . -t docs/api`
 
 ## **What does a DocBlock look like?**
 
@@ -50,21 +45,9 @@ The Description, sometimes called the long description, can provide more informa
 These provide a way to succinctly and uniformly provide meta-information about the associated element. Tags can, for example, describe the type of information that is returned by a method or function. Each tag is preceded by an at-sign (@) and starts on a new line.
 
 
-## **Generating documentation**
-After you have installed phpDocumentor you can use the phpdoc command to generate your documentation.
-
-Throughout this documentation we expect that the phpdoc command is available; thus whenever we ask you to run a command, it will be in the following form
-
-`$ phpdoc`
-
-The basic usage of phpDocumentor is to provide an input location using the command line options (-d for a directory, -f for a file) and tell it to output your documentation to a folder of your liking (-t).
-
-For example:
-
-`$ phpdoc -d ./src -t ./docs/api`
 
 
-What the above example does, is scan all files in the source directory and its subdirectories, perform an analysis and generate a website containing the documentation in the folder docs/api.
+
 
 
 
