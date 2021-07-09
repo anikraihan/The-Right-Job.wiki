@@ -50,5 +50,21 @@ The Description, sometimes called the long description, can provide more informa
 These provide a way to succinctly and uniformly provide meta-information about the associated element. Tags can, for example, describe the type of information that is returned by a method or function. Each tag is preceded by an at-sign (@) and starts on a new line.
 
 
+## **Generating documentation**
+After you have installed phpDocumentor you can use the phpdoc command to generate your documentation.
+
+Throughout this documentation we expect that the phpdoc command is available; thus whenever we ask you to run a command, it will be in the following form
+
+`$ phpdoc`
+
+The basic usage of phpDocumentor is to provide an input location using the command line options (-d for a directory, -f for a file) and tell it to output your documentation to a folder of your liking (-t).
+
+For example:
+
+`$ phpdoc -d ./src -t ./docs/api`
+
+
+What the above example does, is scan all files in the source directory and its subdirectories, perform an analysis and generate a website containing the documentation in the folder docs/api.
+
 
 
