@@ -1,4 +1,4 @@
-# Use Case Name: Find
+# Use Case Name: Search jobs
 ## Actor: Registered User
 ### Description:
  
@@ -27,11 +27,11 @@
 * Exception – Stay on the same page if possible.  
 
 
-# Use Case Name: Create Profile
-## Actor: Registered User
+# Use Case Name: Update Profile
+## Actor: Job-seeker
 
 ### Description
-* User has to provide mandatory information such as name, gender etc)
+* User has to provide mandatory information such as school, university, cgpa etc)
 * User has to upload a profile photo
 * User can consult a HELP section while in the process.
 
@@ -179,6 +179,37 @@
 ### Postcondition:
 * Successful: User is logged out.
 * Unsuccessful: Due to server error or heavy traffic, users can’t open the web page after signing up or getting logged in and logged out.
+* Exception – Stay on the same page if possible.  
+
+# Use Case Name: post review
+## Actor: Job seeker
+### Description:
+ 
+* login to the account. In case of a new user, create an account first.
+* Can write a post to the text section/upload pictures.
+* Bank post not allowed. Have to write/upload something.
+* Can delete the entire post including pictures and caption.
+
+
+### Exception:
+   
+* Blank post section.
+* No database connection.
+* Required page not found.
+* Need to log in again.
+* Attached file missing.
+
+### Precondition:
+ 
+* Need to have an account.
+* Need to login to the account first.
+* Need to know the privacy policy.
+* Need to know the English language to understand the instructions. 
+
+### Post Condition:
+
+* Review Post updates successful – The post/picture has successfully updated to the newsfeed.
+* Review Post update unsuccessful – Stay on the same page showing an error message to the user.
 * Exception – Stay on the same page if possible.  
 
 
