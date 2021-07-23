@@ -1,3 +1,28 @@
+# Use Case Name: Login
+## Actor: Registered Users
+### Description:
+* Registered Users have to enter their username and password and captcha for security purposes.
+
+### Exception:
+
+* Invalid username
+* Invalid password
+* Incorrect captcha
+* User account must be exists
+* User is already logged in
+
+### Precondition:
+
+* Users have devices that support internet service.
+* Users have an internet connection.
+* Users are familiar with web browsing and can interact with websites.
+
+### Postcondition:
+* Successful: Users can Log in
+* Unsuccessful: Due to server error or heavy traffic, users can’t open the web page after signing up or getting logged in.
+* Exception – Stay on the same page if possible. 
+
+
 # Use Case Name: Search jobs
 ## Actor: Registered User
 ### Description:
@@ -112,32 +137,6 @@
 * Exception – Stay on the same page if possible.  
 
 
-
-  
-
-# Use Case Name: Login
-## Actor: Registered Users
-### Description:
-* Registered Users have to enter their username and password and captcha for security purposes.
-
-### Exception:
-
-* Invalid username
-* Invalid password
-* Incorrect captcha
-* User account must be exists
-* User is already logged in
-
-### Precondition:
-
-* Users have devices that support internet service.
-* Users have an internet connection.
-* Users are familiar with web browsing and can interact with websites.
-
-### Postcondition:
-* Successful: Users can Log in
-* Unsuccessful: Due to server error or heavy traffic, users can’t open the web page after signing up or getting logged in.
-* Exception – Stay on the same page if possible.  
 
 # Use Case Name: Reset password
 ## Actor: Registered Users
